@@ -1,0 +1,10 @@
+paper/experiments/variant.py --seed 42
+paper/experiments/variant.py --seed 43
+paper/experiments/variant.py --seed 44
+paper/experiments/variant.py --seed 45
+paper/experiments/variant.py --seed 46
+paper/experiments/variant.py --seed 42 --regional-init imagenet --stages features,fusion --fusion-modes full
+paper/experiments/variant.py --seed 43 --regional-init imagenet --stages features,fusion --fusion-modes full
+paper/experiments/variant.py --seed 44 --regional-init imagenet --stages features,fusion --fusion-modes full
+paper/experiments/variant.py --seed 45 --regional-init imagenet --stages features,fusion --fusion-modes full
+paper/experiments/variant.py --seed 46 --regional-init imagenet --stages features,fusion --fusion-modes full

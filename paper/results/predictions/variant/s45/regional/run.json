@@ -1,0 +1,26 @@
+{
+  "seed": 45,
+  "config": {
+    "image_size": 224,
+    "batch_size": 32,
+    "max_epochs": 15,
+    "patience": 3,
+    "warmup_epochs": 1,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.0005,
+    "weight_decay": 0.01
+  },
+  "class_weights": [
+    2.633813790416829,
+    0.423807434338369,
+    3.8349404424276803
+  ],
+  "train_anchors": [
+    2567,
+    15953,
+    1763
+  ],
+  "best_epoch": 10,
+  "best_macro_f1": 0.9891287449405854,
+  "seconds": 667.0615183897316
+}

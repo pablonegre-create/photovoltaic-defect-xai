@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "parameters": 9430114,
+  "best_epoch": 40,
+  "config": {
+    "model_name": "yolo11s",
+    "image_size": 640,
+    "seed": 42,
+    "epochs": 40
+  },
+  "training_cost": {
+    "training_seconds": 8269.849522604607
+  }
+}

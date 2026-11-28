@@ -1,0 +1,270 @@
+{
+  "seed": 43,
+  "mode": "bce",
+  "features": "outputs/variant/s43/features_trained",
+  "best_epoch": 4,
+  "best_val_map": 0.969297785809319,
+  "metrics": {
+    "val": {
+      "num_samples": 5000,
+      "thresholds": [
+        0.35,
+        0.5499999999999999,
+        0.3,
+        0.65,
+        0.49999999999999994,
+        0.49999999999999994
+      ],
+      "overall": {
+        "num_classes": 6,
+        "map": 0.969297785809319,
+        "precision_macro": 0.9487766933585727,
+        "recall_macro": 0.9332339534899265,
+        "f1_macro": 0.9407174693995493,
+        "precision_micro": 0.9544827586206897,
+        "recall_micro": 0.9440654843110505,
+        "f1_micro": 0.9492455418381345,
+        "hamming_loss": 0.012333333333333333,
+        "subset_accuracy": 0.9308
+      },
+      "per_class": [
+        {
+          "class": "crack",
+          "positive_support": 463,
+          "negative_support": 4537,
+          "average_precision": 0.8899300965557913,
+          "ap_missing_positives": false,
+          "threshold": 0.35,
+          "precision": 0.8173913043478261,
+          "recall": 0.8120950323974082,
+          "f1": 0.8147345612134345
+        },
+        {
+          "class": "finger",
+          "positive_support": 1904,
+          "negative_support": 3096,
+          "average_precision": 0.992268700823536,
+          "ap_missing_positives": false,
+          "threshold": 0.5499999999999999,
+          "precision": 0.9725303750660328,
+          "recall": 0.9669117647058824,
+          "f1": 0.9697129312615222
+        },
+        {
+          "class": "black_core",
+          "positive_support": 686,
+          "negative_support": 4314,
+          "average_precision": 0.9967878643066463,
+          "ap_missing_positives": false,
+          "threshold": 0.3,
+          "precision": 0.9927113702623906,
+          "recall": 0.9927113702623906,
+          "f1": 0.9927113702623906
+        },
+        {
+          "class": "thick_line",
+          "positive_support": 296,
+          "negative_support": 4704,
+          "average_precision": 0.9370541551906327,
+          "ap_missing_positives": false,
+          "threshold": 0.65,
+          "precision": 0.915129151291513,
+          "recall": 0.8378378378378378,
+          "f1": 0.8747795414462081
+        },
+        {
+          "class": "short_circuit",
+          "positive_support": 197,
+          "negative_support": 4803,
+          "average_precision": 0.9997458979793074,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 0.9948979591836735,
+          "recall": 0.9898477157360406,
+          "f1": 0.9923664122137404
+        },
+        {
+          "class": "horizontal_dislocation",
+          "positive_support": 119,
+          "negative_support": 4881,
+          "average_precision": 0.9999999999999998,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "healthy": {
+        "num_samples": 1705,
+        "false_positive_rate_any_label": 0.01994134897360704,
+        "specificity": 0.980058651026393
+      },
+      "strata": {
+        "single_type": {
+          "num_images": 2933,
+          "positive_support": {
+            "crack": 221.0,
+            "finger": 1555.0,
+            "black_core": 661.0,
+            "thick_line": 180.0,
+            "short_circuit": 197.0,
+            "horizontal_dislocation": 119.0
+          },
+          "subset_accuracy": 0.9403341288782816,
+          "hamming_loss": 0.010683032162745767,
+          "f1_micro": 0.9682646860229575,
+          "f1_macro": 0.9535873824035006,
+          "map": 0.9782218805482881
+        },
+        "multilabel": {
+          "num_images": 362,
+          "positive_support": {
+            "crack": 242.0,
+            "finger": 349.0,
+            "black_core": 25.0,
+            "thick_line": 116.0,
+            "short_circuit": 0.0,
+            "horizontal_dislocation": 0.0
+          },
+          "subset_accuracy": 0.6215469613259669,
+          "hamming_loss": 0.06767955801104972,
+          "f1_micro": 0.8895567242674681,
+          "f1_macro": 0.5891852118158608,
+          "map": null
+        }
+      }
+    },
+    "test": {
+      "num_samples": 5392,
+      "thresholds": [
+        0.35,
+        0.5499999999999999,
+        0.3,
+        0.65,
+        0.49999999999999994,
+        0.49999999999999994
+      ],
+      "overall": {
+        "num_classes": 6,
+        "map": 0.9707774146688996,
+        "precision_macro": 0.9558281614002618,
+        "recall_macro": 0.930491192951711,
+        "f1_macro": 0.9423229565925025,
+        "precision_micro": 0.9622216662496873,
+        "recall_micro": 0.946591188776766,
+        "f1_micro": 0.9543424317617866,
+        "hamming_loss": 0.011374876360039565,
+        "subset_accuracy": 0.9369436201780416
+      },
+      "per_class": [
+        {
+          "class": "crack",
+          "positive_support": 471,
+          "negative_support": 4921,
+          "average_precision": 0.8961994789302946,
+          "ap_missing_positives": false,
+          "threshold": 0.35,
+          "precision": 0.8387799564270153,
+          "recall": 0.8174097664543525,
+          "f1": 0.8279569892473119
+        },
+        {
+          "class": "finger",
+          "positive_support": 1920,
+          "negative_support": 3472,
+          "average_precision": 0.9929280788837489,
+          "ap_missing_positives": false,
+          "threshold": 0.5499999999999999,
+          "precision": 0.9706345044572627,
+          "recall": 0.9640625,
+          "f1": 0.9673373399529658
+        },
+        {
+          "class": "black_core",
+          "positive_support": 685,
+          "negative_support": 4707,
+          "average_precision": 0.9950321924190572,
+          "ap_missing_positives": false,
+          "threshold": 0.3,
+          "precision": 0.9927113702623906,
+          "recall": 0.9941605839416059,
+          "f1": 0.9934354485776805
+        },
+        {
+          "class": "thick_line",
+          "positive_support": 296,
+          "negative_support": 5096,
+          "average_precision": 0.9406696323157536,
+          "ap_missing_positives": false,
+          "threshold": 0.65,
+          "precision": 0.9411764705882353,
+          "recall": 0.8108108108108109,
+          "f1": 0.8711433756805808
+        },
+        {
+          "class": "short_circuit",
+          "positive_support": 572,
+          "negative_support": 4820,
+          "average_precision": 0.9999757499576337,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 1.0,
+          "recall": 0.9965034965034965,
+          "f1": 0.9982486865148862
+        },
+        {
+          "class": "horizontal_dislocation",
+          "positive_support": 119,
+          "negative_support": 5273,
+          "average_precision": 0.9998593555069086,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 0.9916666666666667,
+          "recall": 1.0,
+          "f1": 0.99581589958159
+        }
+      ],
+      "healthy": {
+        "num_samples": 1710,
+        "false_positive_rate_any_label": 0.01695906432748538,
+        "specificity": 0.9830409356725146
+      },
+      "strata": {
+        "single_type": {
+          "num_images": 3318,
+          "positive_support": {
+            "crack": 223.0,
+            "finger": 1577.0,
+            "black_core": 660.0,
+            "thick_line": 167.0,
+            "short_circuit": 572.0,
+            "horizontal_dislocation": 119.0
+          },
+          "subset_accuracy": 0.9475587703435805,
+          "hamming_loss": 0.009644364074743821,
+          "f1_micro": 0.9712574850299401,
+          "f1_macro": 0.9557337372128861,
+          "map": 0.9820224948554261
+        },
+        "multilabel": {
+          "num_images": 364,
+          "positive_support": {
+            "crack": 248.0,
+            "finger": 343.0,
+            "black_core": 25.0,
+            "thick_line": 129.0,
+            "short_circuit": 0.0,
+            "horizontal_dislocation": 0.0
+          },
+          "subset_accuracy": 0.6236263736263736,
+          "hamming_loss": 0.0673076923076923,
+          "f1_micro": 0.8911917098445595,
+          "f1_macro": 0.5838076288498262,
+          "map": null
+        }
+      }
+    }
+  },
+  "status": "complete"
+}

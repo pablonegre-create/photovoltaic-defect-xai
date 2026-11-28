@@ -1,0 +1,24 @@
+{
+ "splits": {
+  "train": {
+   "images": 23546,
+   "leaked": 0
+  },
+  "val": {
+   "images": 5061,
+   "leaked": 449
+  },
+  "test": {
+   "images": 5052,
+   "leaked": 446
+  }
+ },
+ "leaked_test_per_class": {
+  "crack": 32,
+  "finger": 171,
+  "black_core": 85,
+  "thick_line": 6,
+  "short_circuit": 68,
+  "horizontal_dislocation": 0
+ }
+}

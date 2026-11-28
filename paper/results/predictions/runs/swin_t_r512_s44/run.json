@@ -1,0 +1,302 @@
+{
+  "protocol_id": "pvel6-eda-v1",
+  "data_fingerprint": "2f14794ccc41d8c422b984419118468c9c15db85194a658389de2465e4b99903",
+  "class_names": [
+    "crack",
+    "finger",
+    "black_core",
+    "thick_line",
+    "short_circuit",
+    "horizontal_dislocation"
+  ],
+  "config": {
+    "seed": 44,
+    "sampler_seed": 44,
+    "image_size": 512,
+    "batch_size": 8,
+    "effective_batch_size": 32,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.0005,
+    "weight_decay": 0.01,
+    "amp": true,
+    "max_epochs": 30,
+    "patience": 5,
+    "warmup_epochs": 2,
+    "model_name": "swin_t",
+    "workers": 6
+  },
+  "parameters": 27523968,
+  "status": "complete",
+  "completed_updates": 6574,
+  "best_epoch": 15,
+  "best_map": 0.9641789249527136,
+  "completed_epochs": 20,
+  "training_cost": {
+    "training_seconds": 3184.53199429065,
+    "peak_allocated_bytes": 3777016832,
+    "device": "NVIDIA H100 80GB HBM3"
+  },
+  "stop_reason": "early_stopping",
+  "metrics": {
+    "val": {
+      "num_samples": 5000,
+      "thresholds": [
+        0.65,
+        0.5499999999999999,
+        0.2,
+        0.7999999999999999,
+        0.1,
+        0.49999999999999994
+      ],
+      "overall": {
+        "num_classes": 6,
+        "map": 0.9641789188800746,
+        "precision_macro": 0.9322033050089497,
+        "recall_macro": 0.9307149411045721,
+        "f1_macro": 0.9312734081780615,
+        "precision_micro": 0.9400708253881777,
+        "recall_micro": 0.9416098226466576,
+        "f1_micro": 0.9408396946564885,
+        "hamming_loss": 0.014466666666666666,
+        "subset_accuracy": 0.9182
+      },
+      "per_class": [
+        {
+          "class": "crack",
+          "positive_support": 463,
+          "negative_support": 4537,
+          "average_precision": 0.8695104030324893,
+          "ap_missing_positives": false,
+          "threshold": 0.65,
+          "precision": 0.815242494226328,
+          "recall": 0.7624190064794817,
+          "f1": 0.7879464285714286
+        },
+        {
+          "class": "finger",
+          "positive_support": 1904,
+          "negative_support": 3096,
+          "average_precision": 0.9900468905769818,
+          "ap_missing_positives": false,
+          "threshold": 0.5499999999999999,
+          "precision": 0.9565217391304348,
+          "recall": 0.9705882352941176,
+          "f1": 0.9635036496350365
+        },
+        {
+          "class": "black_core",
+          "positive_support": 686,
+          "negative_support": 4314,
+          "average_precision": 0.9980920312404733,
+          "ap_missing_positives": false,
+          "threshold": 0.2,
+          "precision": 0.9926900584795322,
+          "recall": 0.9897959183673469,
+          "f1": 0.9912408759124087
+        },
+        {
+          "class": "thick_line",
+          "positive_support": 296,
+          "negative_support": 4704,
+          "average_precision": 0.9275264790972905,
+          "ap_missing_positives": false,
+          "threshold": 0.7999999999999999,
+          "precision": 0.8388157894736842,
+          "recall": 0.8614864864864865,
+          "f1": 0.85
+        },
+        {
+          "class": "short_circuit",
+          "positive_support": 197,
+          "negative_support": 4803,
+          "average_precision": 0.9998977093332118,
+          "ap_missing_positives": false,
+          "threshold": 0.1,
+          "precision": 0.9899497487437185,
+          "recall": 1.0,
+          "f1": 0.9949494949494949
+        },
+        {
+          "class": "horizontal_dislocation",
+          "positive_support": 119,
+          "negative_support": 4881,
+          "average_precision": 0.9999999999999998,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "healthy": {
+        "num_samples": 1705,
+        "false_positive_rate_any_label": 0.02404692082111437,
+        "specificity": 0.9759530791788856
+      },
+      "strata": {
+        "single_type": {
+          "num_images": 2933,
+          "positive_support": {
+            "crack": 221.0,
+            "finger": 1555.0,
+            "black_core": 661.0,
+            "thick_line": 180.0,
+            "short_circuit": 197.0,
+            "horizontal_dislocation": 119.0
+          },
+          "subset_accuracy": 0.920218206614388,
+          "hamming_loss": 0.01426298443004887,
+          "f1_micro": 0.9578505457598656,
+          "f1_macro": 0.9351916595845693,
+          "map": 0.9707898600089951
+        },
+        "multilabel": {
+          "num_images": 362,
+          "positive_support": {
+            "crack": 242.0,
+            "finger": 349.0,
+            "black_core": 25.0,
+            "thick_line": 116.0,
+            "short_circuit": 0.0,
+            "horizontal_dislocation": 0.0
+          },
+          "subset_accuracy": 0.6298342541436464,
+          "hamming_loss": 0.06537753222836096,
+          "f1_micro": 0.8940298507462686,
+          "f1_macro": 0.5966671366429963,
+          "map": null
+        }
+      }
+    },
+    "test": {
+      "num_samples": 5392,
+      "thresholds": [
+        0.65,
+        0.5499999999999999,
+        0.2,
+        0.7999999999999999,
+        0.1,
+        0.49999999999999994
+      ],
+      "overall": {
+        "num_classes": 6,
+        "map": 0.9666827356095783,
+        "precision_macro": 0.934375293073332,
+        "recall_macro": 0.928347149853082,
+        "f1_macro": 0.9311929741444134,
+        "precision_micro": 0.94683731233079,
+        "recall_micro": 0.94683731233079,
+        "f1_micro": 0.94683731233079,
+        "hamming_loss": 0.013353115727002967,
+        "subset_accuracy": 0.9258160237388724
+      },
+      "per_class": [
+        {
+          "class": "crack",
+          "positive_support": 471,
+          "negative_support": 4921,
+          "average_precision": 0.8785616616014518,
+          "ap_missing_positives": false,
+          "threshold": 0.65,
+          "precision": 0.8239277652370203,
+          "recall": 0.7749469214437368,
+          "f1": 0.7986870897155361
+        },
+        {
+          "class": "finger",
+          "positive_support": 1920,
+          "negative_support": 3472,
+          "average_precision": 0.9927589072093357,
+          "ap_missing_positives": false,
+          "threshold": 0.5499999999999999,
+          "precision": 0.9549411162314388,
+          "recall": 0.9713541666666666,
+          "f1": 0.9630777175316292
+        },
+        {
+          "class": "black_core",
+          "positive_support": 685,
+          "negative_support": 4707,
+          "average_precision": 0.9985754090818896,
+          "ap_missing_positives": false,
+          "threshold": 0.2,
+          "precision": 0.9927007299270073,
+          "recall": 0.9927007299270073,
+          "f1": 0.9927007299270073
+        },
+        {
+          "class": "thick_line",
+          "positive_support": 296,
+          "negative_support": 5096,
+          "average_precision": 0.9302004357647932,
+          "ap_missing_positives": false,
+          "threshold": 0.7999999999999999,
+          "precision": 0.8512110726643599,
+          "recall": 0.831081081081081,
+          "f1": 0.841025641025641
+        },
+        {
+          "class": "short_circuit",
+          "positive_support": 572,
+          "negative_support": 4820,
+          "average_precision": 0.9999999999999999,
+          "ap_missing_positives": false,
+          "threshold": 0.1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "class": "horizontal_dislocation",
+          "positive_support": 119,
+          "negative_support": 5273,
+          "average_precision": 0.9999999999999999,
+          "ap_missing_positives": false,
+          "threshold": 0.49999999999999994,
+          "precision": 0.9834710743801653,
+          "recall": 1.0,
+          "f1": 0.9916666666666667
+        }
+      ],
+      "healthy": {
+        "num_samples": 1710,
+        "false_positive_rate_any_label": 0.02982456140350877,
+        "specificity": 0.9701754385964912
+      },
+      "strata": {
+        "single_type": {
+          "num_images": 3318,
+          "positive_support": {
+            "crack": 223.0,
+            "finger": 1577.0,
+            "black_core": 660.0,
+            "thick_line": 167.0,
+            "short_circuit": 572.0,
+            "horizontal_dislocation": 119.0
+          },
+          "subset_accuracy": 0.9358047016274864,
+          "hamming_loss": 0.011502913401647578,
+          "f1_micro": 0.9659276893319446,
+          "f1_macro": 0.9421543861134122,
+          "map": 0.9782746452319913
+        },
+        "multilabel": {
+          "num_images": 364,
+          "positive_support": {
+            "crack": 248.0,
+            "finger": 343.0,
+            "black_core": 25.0,
+            "thick_line": 129.0,
+            "short_circuit": 0.0,
+            "horizontal_dislocation": 0.0
+          },
+          "subset_accuracy": 0.6263736263736264,
+          "hamming_loss": 0.06913919413919414,
+          "f1_micro": 0.8883961566888396,
+          "f1_macro": 0.5819117938754872,
+          "map": null
+        }
+      }
+    }
+  }
+}

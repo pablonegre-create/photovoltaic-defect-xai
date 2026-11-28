@@ -1,0 +1,64 @@
+% Study overview (compiled to envio/fig_overview.pdf; the manuscript includes the PDF only)
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\definecolor{c1}{HTML}{2a78d6}
+\definecolor{c2}{HTML}{eb6834}
+\definecolor{c3}{HTML}{1baf7a}
+\definecolor{ink}{HTML}{0b0b0b}
+\definecolor{ink2}{HTML}{52514e}
+\definecolor{fill1}{HTML}{eaf2fc}
+\definecolor{fill2}{HTML}{fdeee7}
+\definecolor{fill3}{HTML}{e6f6f0}
+\definecolor{fill0}{HTML}{f3f2ef}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, text=ink, node distance=3.2mm and 4mm,
+  box/.style={draw=ink2, line width=0.5pt, rounded corners=2pt, align=flush left, inner sep=3pt,
+              text width=#1, execute at begin node={\hyphenpenalty=10000\relax}},
+  box/.default=38mm,
+  hd/.style={font=\scriptsize\bfseries},
+  arr/.style={-{Latex[length=1.6mm]}, line width=0.6pt, draw=ink2}]
+
+% data and audit
+\node[box=34mm, fill=fill0] (data) {\textbf{PVEL-AD} (official release)\\
+  35{,}003 EL cell images\\ 6 defect classes + healthy\\ image labels + defect boxes};
+\node[box=34mm, fill=fill0, below=of data] (ucf) {\textbf{UCF-EL} (external)\\
+  11{,}851 EL cell images\\ crack, finger + 2 extra labels\\ no healthy cells};
+\node[box=40mm, fill=fill2, right=of data] (audit) {\textbf{Duplicate detection}\\
+  SHA-256 (exact) + pHash $\le$2 bits\\ \& 16$\times$16 thumbnail MAE $\le$8\\
+  $\rightarrow$ duplicate groups\\ $\rightarrow$ leakage across official splits};
+\node[box=40mm, fill=fill0, below=of audit] (split) {\textbf{Group-aware split}\\
+  70/15/15 by duplicate group,\\ multi-label stratified\\ 23{,}267 / 5{,}000 / 5{,}392 images};
+
+% three studies
+\node[box=56mm, fill=fill2, right=of audit, yshift=4mm] (leak) {\textbf{1. Leakage audit and its effect}\\
+  official PVEL-AD and UCF-EL splits audited\\
+  ConvNeXt-T on an image-level split (3 seeds):\\
+  leaked vs clean positives (AUROC, recall,\\
+  composition-adjusted miss rate)};
+\node[box=56mm, fill=fill1, below=of leak] (bench) {\textbf{2. Multi-seed benchmark} (5 seeds)\\
+  EfficientNet-B0, ConvNeXt-T, Swin-T\\
+  box-supervised global--regional variant + ablations\\
+  capacity-matched 2$\times$ConvNeXt-T ensemble, YOLO11s\\
+  paired $t$-tests, group bootstrap, H100 latency};
+\node[box=56mm, fill=fill3, below=of bench] (xai) {\textbf{3. Explanation evaluation}\\
+  Grad-CAM, Layer-CAM; 1{,}615 test image--class pairs\\
+  plausibility: Pointing Game, area-corrected energy\\
+  faithfulness: deletion (mean, blur), insertion\\
+  model-randomisation sanity checks};
+\node[box=56mm, fill=fill0, below=of xai] (ext) {\textbf{4. External validation} (UCF-EL)\\
+  leakage audit, zero-shot transfer,\\ fine-tuning (ImageNet vs PVEL-AD init.),\\
+  explanations under domain shift};
+
+\draw[arr] (data) -- (audit);
+\draw[arr] (audit) -- (split);
+\draw[arr] (audit.east) -- ++(2mm,0) |- (leak.west);
+\draw[arr] (split.east) -- ++(2mm,0) |- (bench.west);
+\draw[arr] (split.east) -- ++(2mm,0) |- (xai.west);
+\draw[arr] (ucf.south) |- (ext.west);
+\draw[arr, dashed] (bench.east) -- ++(2.5mm,0) |- node[pos=0.25, right, align=left, font=\tiny, text=ink2]{trained\\models} (ext.east);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,79 @@
+{
+  "tag": "convnext_tiny_imagenet_f1_s44",
+  "model": "convnext_tiny",
+  "init": "imagenet",
+  "fraction": 1.0,
+  "seed": 44,
+  "train_images": 8115,
+  "best_epoch": 8,
+  "best_val_mAP": 0.9218772022018696,
+  "test_mAP4": 90.57392739289918,
+  "test_mAP2": 96.92851549487814,
+  "test_F1_macro4": 83.92488831468741,
+  "thresholds": [
+    0.3,
+    0.6,
+    0.75,
+    0.7
+  ],
+  "AP_crack": 97.5945978309087,
+  "AP_finger": 96.26243315884759,
+  "AP_solderpad": 86.90006900602533,
+  "AP_interconnect": 81.5386095758151,
+  "F1_crack": 91.46005509641874,
+  "F1_finger": 89.36926265916495,
+  "F1_solderpad": 78.5544460294817,
+  "F1_interconnect": 76.31578947368422,
+  "seconds": 686.6081662476063,
+  "history": [
+    {
+      "epoch": 1,
+      "val_mAP": 0.8619595546108537
+    },
+    {
+      "epoch": 2,
+      "val_mAP": 0.8928699020401825
+    },
+    {
+      "epoch": 3,
+      "val_mAP": 0.8942335279223412
+    },
+    {
+      "epoch": 4,
+      "val_mAP": 0.9092354042153692
+    },
+    {
+      "epoch": 5,
+      "val_mAP": 0.9161905384774898
+    },
+    {
+      "epoch": 6,
+      "val_mAP": 0.9207016858679865
+    },
+    {
+      "epoch": 7,
+      "val_mAP": 0.9075064894866668
+    },
+    {
+      "epoch": 8,
+      "val_mAP": 0.9218772022018696
+    },
+    {
+      "epoch": 9,
+      "val_mAP": 0.9151218857165047
+    },
+    {
+      "epoch": 10,
+      "val_mAP": 0.9026165123820564
+    },
+    {
+      "epoch": 11,
+      "val_mAP": 0.9174447788373258
+    },
+    {
+      "epoch": 12,
+      "val_mAP": 0.9139102225599827
+    }
+  ],
+  "status": "complete"
+}

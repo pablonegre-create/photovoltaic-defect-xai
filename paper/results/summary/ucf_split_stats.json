@@ -1,0 +1,39 @@
+{
+ "official_images": 11851,
+ "unique_images": 11840,
+ "exact_duplicate_files": 11,
+ "test_images_with_exact_or_near_duplicate_in_train": 86,
+ "splits": {
+  "train": 8115,
+  "val": 1436,
+  "test": 2289
+ },
+ "label_support": {
+  "train": {
+   "crack": 3219,
+   "finger": 5936,
+   "solderpad": 3798,
+   "interconnect": 360
+  },
+  "val": {
+   "crack": 566,
+   "finger": 1048,
+   "solderpad": 668,
+   "interconnect": 64
+  },
+  "test": {
+   "crack": 918,
+   "finger": 1708,
+   "solderpad": 1116,
+   "interconnect": 44
+  }
+ },
+ "test_localization_valid": 2077,
+ "image_sizes": {
+  "296x295": 758,
+  "297x295": 370,
+  "294x291": 331,
+  "295x293": 330,
+  "296x294": 311
+ }
+}

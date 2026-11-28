@@ -1,0 +1,27 @@
+{
+  "unique_images_with_copy_in_both_official_trainval_and_test": 321,
+  "exact_cross_with_label_conflict": 28,
+  "official_test_unique_images": 19105,
+  "official_test_images_with_exact_or_near_duplicate_in_trainval": 942,
+  "of_which_exact": 321,
+  "of_which_near_only": 621,
+  "leaked_test_label_counts": {
+    "finger": 407,
+    "short_circuit": 174,
+    "black_core": 289,
+    "crack": 101,
+    "thick_line": 16,
+    "star_crack": 24,
+    "corner": 2
+  },
+  "origin_multiplicity": {
+    "1": 33726,
+    "2": 321
+  },
+  "source_files_per_origin": {
+    "old_trainval": 4500,
+    "old_test": 19150,
+    "good": 11353
+  },
+  "source_files_that_are_exact_copies": 956
+}

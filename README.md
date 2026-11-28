@@ -2,6 +2,10 @@
 
 Este trabajo compara tres redes de clasificación multietiqueta para seis tipos de defecto en imágenes de electroluminiscencia. También estudia qué aporta una rama regional a ConvNeXt-Tiny en las predicciones y en los mapas que las explican.
 
+## Artículo
+
+La carpeta [`paper/`](paper/README.md) amplía este trabajo con el código, las particiones y los resultados por imagen del artículo *Leakage, seed variance and explanation faithfulness in multi-label photovoltaic defect classification from electroluminescence images*: auditoría de duplicados, evaluación con cinco semillas y controles, evaluación de las explicaciones a gran escala y validación externa en UCF-EL. Sus instrucciones están en inglés.
+
 ## Datos
 
 Descarga PVEL-AD desde el [repositorio de sus autores](https://github.com/binyisu/PVEL-AD), incluidas las anotaciones de prueba. Coloca los archivos en la siguiente estructura.

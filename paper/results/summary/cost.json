@@ -1,0 +1,38 @@
+{
+  "efficientnet_b0": {
+    "params_M": 4.015234,
+    "latency_median_ms": 2.199760638177395,
+    "latency_p90_ms": 2.2288049571216106,
+    "peak_allocated_bytes": 123637248,
+    "peak_reserved_bytes": 165675008
+  },
+  "convnext_tiny": {
+    "params_M": 27.824742,
+    "latency_median_ms": 2.964042592793703,
+    "latency_p90_ms": 2.9693487100303173,
+    "peak_allocated_bytes": 227024384,
+    "peak_reserved_bytes": 264241152
+  },
+  "swin_t": {
+    "params_M": 27.523968,
+    "latency_median_ms": 3.9648031815886497,
+    "latency_p90_ms": 4.002908989787102,
+    "peak_allocated_bytes": 244815872,
+    "peak_reserved_bytes": 331350016
+  },
+  "ensemble2_convnext": {
+    "params_M": 55.649484,
+    "latency_median_ms": 5.904440768063068,
+    "latency_p90_ms": 5.911194998770952,
+    "peak_allocated_bytes": 338746368,
+    "peak_reserved_bytes": 400556032
+  },
+  "variant": {
+    "params_M": 55.866834,
+    "latency_median_ms": 12.395770289003849,
+    "latency_p90_ms": 12.443318217992783,
+    "peak_allocated_bytes": 577761792,
+    "peak_reserved_bytes": 859832320
+  },
+  "device": "NVIDIA H100 80GB HBM3"
+}

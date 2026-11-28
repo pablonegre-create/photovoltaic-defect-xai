@@ -1,0 +1,11 @@
+,,rand_head,rand_head,rand_backbone,rand_backbone,rand_readouts,rand_readouts,rand_encoders,rand_encoders
+,,mean,count,mean,count,mean,count,mean,count
+model,method,,,,,,,,
+convnext_tiny,gradcam,0.16915282746709168,200,0.029846645091917236,200,,0,,0
+convnext_tiny,layercam,0.6070560873157832,200,-0.017789602179169778,200,,0,,0
+efficientnet_b0,gradcam,-0.13926545632353174,200,-0.02116522789617727,200,,0,,0
+efficientnet_b0,layercam,0.6628368956835514,200,-0.02734815605083717,200,,0,,0
+swin_t,gradcam,0.11884780189920978,200,-0.03008910113265033,190,,0,,0
+swin_t,layercam,0.28074327550767786,200,0.015703762658364814,200,,0,,0
+variant,gradcam,,0,,0,0.04257728265507924,200,0.03405782215170555,200
+variant,layercam,,0,,0,0.4984967433965947,200,-0.04610793080458995,200
